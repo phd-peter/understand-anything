@@ -49,6 +49,12 @@ Generate a packet:
 pnpm ownit generate ./evals/fixtures/singapore-admin.md --context meeting --out ./ownit-output/singapore
 ```
 
+By default, OwnIt uses `OWNIT_MODEL` from `.env`. To override it for one run:
+
+```bash
+pnpm ownit generate ./input.md --context camera --out ./ownit-output/custom --model gpt-5.5
+```
+
 Available contexts:
 
 - `meeting`

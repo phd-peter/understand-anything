@@ -67,6 +67,46 @@ describe("ownit CLI", () => {
     });
   });
 
+  it("uses OWNIT_MODEL from the environment when --model is omitted", async () => {
+    const cwd = await createTempProject();
+    await writeFile(path.join(cwd, "input.md"), "source text", "utf8");
+    const io = createIo();
+    let observedModel: string | undefined;
+
+    const exitCode = await runCli(["generate", "input.md", "--context", "camera"], {
+      cwd,
+      io: io.io,
+      env: { OPENAI_API_KEY: "test-key", OWNIT_MODEL: "env-model" },
+      generate: async (options) => {
+        observedModel = options.model;
+        return sampleVoicePacket;
+      },
+    });
+
+    expect(exitCode).toBe(0);
+    expect(observedModel).toBe("env-model");
+  });
+
+  it("lets --model override OWNIT_MODEL", async () => {
+    const cwd = await createTempProject();
+    await writeFile(path.join(cwd, "input.md"), "source text", "utf8");
+    const io = createIo();
+    let observedModel: string | undefined;
+
+    const exitCode = await runCli(["generate", "input.md", "--context", "camera", "--model", "cli-model"], {
+      cwd,
+      io: io.io,
+      env: { OPENAI_API_KEY: "test-key", OWNIT_MODEL: "env-model" },
+      generate: async (options) => {
+        observedModel = options.model;
+        return sampleVoicePacket;
+      },
+    });
+
+    expect(exitCode).toBe(0);
+    expect(observedModel).toBe("cli-model");
+  });
+
   it("fails clearly for invalid contexts", async () => {
     const io = createIo();
     const exitCode = await runCli(["generate", "input.md", "--context", "video"], { io: io.io });
