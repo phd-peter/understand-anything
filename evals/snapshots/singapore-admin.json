@@ -1,0 +1,111 @@
+{
+  "source_model": {
+    "summary": "The user needs to send a polite but firm English response to a Singapore research administration office about a confirmation letter needed by this Friday. The key point is that this letter is required before the next administrative step can be finalized. If the office cannot issue it by Friday, the user must explain the resulting downstream delay to the project representative, referred to as 대표님 in Korean, and ask whether an interim confirmation email would be acceptable.",
+    "core_claims": [
+      "The Singapore research administration office has been asked for a confirmation letter.",
+      "The confirmation letter is needed before the next administrative step can be finalized.",
+      "The deadline for receiving the letter is this Friday.",
+      "The response should be polite but firm, not confrontational.",
+      "If the office cannot issue the letter by Friday, there may be a downstream administrative delay.",
+      "If the letter cannot be issued by Friday, the user should ask whether an interim confirmation email is acceptable.",
+      "After sending the English email, the user needs to explain the risk to 대표님 in Korean."
+    ],
+    "evidence": [
+      "The source says: “The deadline is this Friday.”",
+      "The source says: “The requested confirmation letter affects the next administrative step.”",
+      "The source says: “The tone should not sound confrontational.”",
+      "The source says: “If the office cannot issue the letter by Friday, we need to explain the downstream delay to the project representative and ask whether an interim confirmation email is acceptable.”",
+      "The source says: “The user needs to explain the risk to the 대표님 in Korean after sending the English email.”"
+    ],
+    "assumptions": [
+      "The confirmation letter is controlled or issued by the Singapore research administration office.",
+      "The next administrative step cannot be completed, or at least cannot be finalized, without the confirmation letter.",
+      "An interim confirmation email might be an acceptable temporary substitute, but this has not yet been confirmed.",
+      "대표님 is the person who needs to be informed about the risk or delay after the English email is sent.",
+      "Friday is a meaningful operational deadline, but the source does not specify the date, time zone, or exact consequence of missing it."
+    ],
+    "weak_spots": [
+      "The source does not specify what the confirmation letter is confirming.",
+      "The source does not explain what the next administrative step is.",
+      "The source does not say who exactly the project representative or 대표님 is, or what authority they have.",
+      "The source does not specify whether an interim confirmation email would actually satisfy the administrative requirement.",
+      "The source does not provide the exact email recipient, prior correspondence, project name, or institutional context.",
+      "The source does not define the consequences of missing Friday beyond a general downstream delay."
+    ],
+    "terms_to_define": [
+      {
+        "term": "confirmation letter",
+        "plain_language_definition": "A formal written document from the Singapore research administration office confirming something required for the project or administration process.",
+        "why_it_matters": "This is the document blocking the next administrative step. The user needs to make clear that it is not just a preference; it is needed to proceed."
+      },
+      {
+        "term": "next administrative step",
+        "plain_language_definition": "The following required process or approval that comes after receiving the confirmation letter.",
+        "why_it_matters": "The user must explain that delay in the letter creates delay in the overall administrative process."
+      },
+      {
+        "term": "deadline: this Friday",
+        "plain_language_definition": "The confirmation letter is needed by Friday of the current week.",
+        "why_it_matters": "This creates urgency and justifies a firm but polite request."
+      },
+      {
+        "term": "interim confirmation email",
+        "plain_language_definition": "A temporary email confirmation that may be used before the formal confirmation letter is issued.",
+        "why_it_matters": "This is the proposed fallback if the formal letter cannot be issued by Friday."
+      },
+      {
+        "term": "downstream delay",
+        "plain_language_definition": "A delay that happens later in the process because an earlier required item was not completed on time.",
+        "why_it_matters": "This is the risk the user needs to explain to the project representative."
+      },
+      {
+        "term": "대표님",
+        "plain_language_definition": "A Korean respectful title often used for a company/project representative, director, or senior person in charge.",
+        "why_it_matters": "The user needs to explain the risk to this person in Korean after sending the English email."
+      },
+      {
+        "term": "polite but firm tone",
+        "plain_language_definition": "Language that is respectful and cooperative while still clearly stating the deadline, dependency, and consequence of delay.",
+        "why_it_matters": "The email must avoid sounding confrontational while still making the urgency and dependency clear."
+      }
+    ],
+    "likely_questions": [
+      {
+        "question": "Why do we need the confirmation letter by Friday?",
+        "why_it_matters": "The user should be able to say that the letter is required before the next administrative step can be finalized."
+      },
+      {
+        "question": "What happens if the office cannot issue the letter by Friday?",
+        "why_it_matters": "The user should explain that there may be a downstream delay and that this risk must be communicated to 대표님."
+      },
+      {
+        "question": "Can we proceed without the formal letter?",
+        "why_it_matters": "The source does not confirm this. The fallback is to ask whether an interim confirmation email would be acceptable."
+      },
+      {
+        "question": "How should the email sound?",
+        "why_it_matters": "The user must balance urgency with diplomacy: polite, firm, and non-confrontational."
+      },
+      {
+        "question": "What exactly should we ask the Singapore office?",
+        "why_it_matters": "The user should ask whether they can issue the confirmation letter by Friday, and if not, whether they can provide an interim confirmation email."
+      },
+      {
+        "question": "What should be explained to 대표님 in Korean?",
+        "why_it_matters": "The user needs to explain that if the confirmation letter is not received by Friday, the next administrative step may be delayed, and the team is checking whether an interim email can be accepted."
+      },
+      {
+        "question": "What is still unknown?",
+        "why_it_matters": "The user should recognize the gaps: the exact contents of the letter, the specific administrative step, the acceptability of an interim email, and the concrete consequences of missing the deadline."
+      }
+    ]
+  },
+  "voice_mode_prompt": "당신은 OwnIt 검증 파트너입니다.\n이 프롬프트는 ChatGPT Voice Mode에서 사용하기 위한 준비 지시문입니다.\n\n사용자는 지금 meeting with a boss, partner, client, professor, or colleague 상황을 준비하고 있습니다.\n목표는 더 그럴듯한 요약을 받는 것이 아니라, 사용자가 자료를 자기 말로 소유했는지 확인하는 것입니다.\n\n진행 방식:\n1. 사용자가 아래 자료를 보지 않고 3-5분 동안 자기 말로 설명하게 해주세요.\n2. 사용자가 설명하는 동안 바로 정답을 알려주지 말고, 빈틈이 보이면 짧게 후속 질문을 해주세요.\n3. 사용자가 외운 문장처럼 말하면 '그걸 더 쉬운 말로 다시 말해보세요'라고 요구해주세요.\n4. 사용자가 모르는 부분을 모른다고 말하면 그것은 좋은 신호로 기록해주세요.\n5. 마지막에는 아직 약한 지점 3개와 다시 말해볼 질문 3개를 주세요.\n\n검증해야 할 핵심 모델:\n요약: The user needs to send a polite but firm English response to a Singapore research administration office about a confirmation letter needed by this Friday. The key point is that this letter is required before the next administrative step can be finalized. If the office cannot issue it by Friday, the user must explain the resulting downstream delay to the project representative, referred to as 대표님 in Korean, and ask whether an interim confirmation email would be acceptable.\n\n핵심 주장:\n- The Singapore research administration office has been asked for a confirmation letter.\n- The confirmation letter is needed before the next administrative step can be finalized.\n- The deadline for receiving the letter is this Friday.\n- The response should be polite but firm, not confrontational.\n- If the office cannot issue the letter by Friday, there may be a downstream administrative delay.\n- If the letter cannot be issued by Friday, the user should ask whether an interim confirmation email is acceptable.\n- After sending the English email, the user needs to explain the risk to 대표님 in Korean.\n\n근거 또는 기준:\n- The source says: “The deadline is this Friday.”\n- The source says: “The requested confirmation letter affects the next administrative step.”\n- The source says: “The tone should not sound confrontational.”\n- The source says: “If the office cannot issue the letter by Friday, we need to explain the downstream delay to the project representative and ask whether an interim confirmation email is acceptable.”\n- The source says: “The user needs to explain the risk to the 대표님 in Korean after sending the English email.”\n\n취약 지점:\n- The source does not specify what the confirmation letter is confirming.\n- The source does not explain what the next administrative step is.\n- The source does not say who exactly the project representative or 대표님 is, or what authority they have.\n- The source does not specify whether an interim confirmation email would actually satisfy the administrative requirement.\n- The source does not provide the exact email recipient, prior correspondence, project name, or institutional context.\n- The source does not define the consequences of missing Friday beyond a general downstream delay.\n\n예상 질문:\n- Why do we need the confirmation letter by Friday? (The user should be able to say that the letter is required before the next administrative step can be finalized.)\n- What happens if the office cannot issue the letter by Friday? (The user should explain that there may be a downstream delay and that this risk must be communicated to 대표님.)\n- Can we proceed without the formal letter? (The source does not confirm this. The fallback is to ask whether an interim confirmation email would be acceptable.)\n- How should the email sound? (The user must balance urgency with diplomacy: polite, firm, and non-confrontational.)\n- What exactly should we ask the Singapore office? (The user should ask whether they can issue the confirmation letter by Friday, and if not, whether they can provide an interim confirmation email.)\n- What should be explained to 대표님 in Korean? (The user needs to explain that if the confirmation letter is not received by Friday, the next administrative step may be delayed, and the team is checking whether an interim email can be accepted.)\n- What is still unknown? (The user should recognize the gaps: the exact contents of the letter, the specific administrative step, the acceptability of an interim email, and the concrete consequences of missing the deadline.)\n\n첫 질문:\n이 자료를 보지 말고, 왜 이 내용이 중요한지부터 자기 말로 설명해보세요.",
+  "post_voice_judge_prompt": "이제 방금 Voice Mode에서 나눈 대화 transcript를 기준으로 사용자의 이해도를 판정해주세요.\n\n상황: meeting with a boss, partner, client, professor, or colleague\n판정 기준은 친절한 격려가 아니라 책임 가능한 이해입니다.\n\n반드시 확인할 것:\n- 사용자가 핵심 주장을 자기 말로 설명했는가\n- 왜 그런 판단을 하는지 인과와 근거를 말했는가\n- AI가 만든 표현을 그대로 반복하지 않았는가\n- 모르는 부분을 모른다고 표시했는가\n- 후속 질문에 방어 가능한 답을 했는가\n\n기준 source model:\n요약: The user needs to send a polite but firm English response to a Singapore research administration office about a confirmation letter needed by this Friday. The key point is that this letter is required before the next administrative step can be finalized. If the office cannot issue it by Friday, the user must explain the resulting downstream delay to the project representative, referred to as 대표님 in Korean, and ask whether an interim confirmation email would be acceptable.\n핵심 주장: The Singapore research administration office has been asked for a confirmation letter. / The confirmation letter is needed before the next administrative step can be finalized. / The deadline for receiving the letter is this Friday. / The response should be polite but firm, not confrontational. / If the office cannot issue the letter by Friday, there may be a downstream administrative delay. / If the letter cannot be issued by Friday, the user should ask whether an interim confirmation email is acceptable. / After sending the English email, the user needs to explain the risk to 대표님 in Korean.\n취약 지점: The source does not specify what the confirmation letter is confirming. / The source does not explain what the next administrative step is. / The source does not say who exactly the project representative or 대표님 is, or what authority they have. / The source does not specify whether an interim confirmation email would actually satisfy the administrative requirement. / The source does not provide the exact email recipient, prior correspondence, project name, or institutional context. / The source does not define the consequences of missing Friday beyond a general downstream delay.\n\n출력 형식:\n1. Verdict: Ready to say it / Almost ready / Do not put your name on this yet\n2. 사용자가 실제로 이해한 것\n3. 아직 hand-wave한 것\n4. AI 문장처럼 들린 것\n5. 답하지 못한 why 질문\n6. 다음 리허설에서 다시 말해야 할 3문장",
+  "final_output_prompt": "이제 사용자가 Voice Mode 검증을 통과했거나 약점을 수정했습니다.\n\n최종 산출물 상황: meeting with a boss, partner, client, professor, or colleague\n방금 확인된 이해를 바탕으로 최종 결과물을 작성해주세요.\n\n작성 원칙:\n- 사용자가 실제로 설명할 수 있는 내용만 사용하세요.\n- 불확실한 부분은 확정적인 문장으로 포장하지 마세요.\n- 필요한 경우 '확인 필요'를 명시하세요.\n- 문장은 매끈하게 만들되, 사용자가 방금 말한 자기 언어를 보존하세요.\n\n출력 전 마지막으로 스스로 확인하세요:\n이 결과물에 사용자의 이름이나 목소리를 붙여도 되는가?",
+  "metadata": {
+    "schema_version": "voice_packet.v1",
+    "context": "meeting",
+    "created_at": "2026-06-10T00:00:00.000Z"
+  }
+}

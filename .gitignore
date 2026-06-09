@@ -1,2 +1,7 @@
 .DS_Store
 .gstack-codex-txn/
+node_modules/
+ownit-output/
+.env
+.env.*
+!.env.example
