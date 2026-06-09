@@ -81,13 +81,24 @@ The first scoring rubric should not reward elegant wording. It should reward own
 
 Working name: OwnIt
 
-Core screen:
+Engineering scope update from `/plan-eng-review`:
+
+The first build should not implement its own voice recorder, transcription, or realtime simulator. ChatGPT iPhone Voice Mode is the verification environment for the MVP. OwnIt starts as a TypeScript Node CLI that turns source material into a copy-ready Voice Packet:
+
+- first-pass understanding packet
+- ChatGPT Voice Mode setup prompt
+- post-voice judge prompt
+- final output prompt
+
+This keeps the first product focused on the real contract: helping the user prepare, speak, and then judge whether they own the material.
+
+Future web shape, after CLI validation:
 
 - Left: source material and extracted model
 - Center: rehearsal prompt and voice recorder
 - Right: ownership report
 
-The first version should feel closer to a rehearsal room than a note app.
+The product should feel closer to a rehearsal room than a note app, but the first MVP gets there through ChatGPT Voice Mode instead of OwnIt-owned audio UX.
 
 ## Approaches Considered
 
