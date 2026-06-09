@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "ownit": "tsx src/cli.ts",
+    "sync:macmini": "scripts/sync-to-macmini.sh",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "eval": "tsx evals/runEval.ts"

@@ -95,6 +95,36 @@ pnpm eval
 
 `pnpm eval` writes snapshots to `evals/snapshots/`.
 
+## Mac Mini
+
+The current deployment shape is private remote CLI access:
+
+- MacBook: develop, commit, and sync
+- Mac mini: keep the runnable project under `/Users/peter/Projects/Understand-Anything`
+- External computer: connect to the Mac mini through Tailscale + SSH
+
+Sync from the MacBook:
+
+```bash
+pnpm sync:macmini
+```
+
+The sync script copies source, git history, and `.env`, while excluding `node_modules/`, `ownit-output/`, `.gstack-codex-txn/`, and `.DS_Store`.
+
+Connect from another Tailscale-enabled computer:
+
+```bash
+ssh peter@100.86.8.53
+cd ~/Projects/Understand-Anything
+pnpm ownit --help
+```
+
+If the Mac mini Tailscale IP changes, override the sync target:
+
+```bash
+OWNIT_REMOTE_HOST=peter@<tailscale-ip> pnpm sync:macmini
+```
+
 ## MVP Boundaries
 
 In scope:
